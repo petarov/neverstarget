@@ -9,22 +9,22 @@ All of your starred Github projects in one list. You never check on them anyway.
 
 - [How to use](#how-to-use)
 - [Star Lists](#star-lists)
-  - [🖲AI (81)](#ai-81)
+  - [🖲 AI (82)](#-ai-82)
   - [🖥️ desktop/cli-apps (52)](#️-desktopcli-apps-52)
   - [🛠️ dev-tools (64)](#️-dev-tools-64)
   - [🕹️ gfx-&-game-dev (95)](#️-gfx--game-dev-95)
   - [🩵 go-dev (65)](#-go-dev-65)
-  - [📟hack-&-devices (19)](#hack--devices-19)
+  - [📟 hack-&-devices (19)](#-hack--devices-19)
   - [☕️ java-dev (73)](#️-java-dev-73)
   - [💡 knowledge (84)](#-knowledge-84)
   - [🤖 MCP (10)](#-mcp-10)
-  - [📱mdm (12)](#mdm-12)
-  - [🎸music-audio (17)](#music-audio-17)
+  - [📱 mdm (12)](#-mdm-12)
+  - [🎸 music-audio (17)](#-music-audio-17)
   - [📦 platforms (43)](#-platforms-43)
-  - [👾 re-game (12)](#-re-game-12)
+  - [👾 re-game (13)](#-re-game-13)
   - [🦀 rust-dev (2)](#-rust-dev-2)
-  - [🕸️ web-dev (62)](#️-web-dev-62)
-  - [Other (134)](#other-134)
+  - [🕸️ web-dev (63)](#️-web-dev-63)
+  - [Other (122)](#other-122)
 
 # How to use
 
@@ -47,7 +47,7 @@ All of your starred Github projects in one list. You never check on them anyway.
 5. The workflow regenerates `README.md` with your public star lists and commits it back to `main`.
 # Star Lists
 
-## 🖲AI (81)
+## 🖲 AI (82)
 
 LLMs, ML, RL, etc.
 
@@ -132,6 +132,7 @@ LLMs, ML, RL, etc.
 - **[can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)** — ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
 - **[0cv/herdr-mobile-relay](https://github.com/0cv/herdr-mobile-relay)** — Approve and monitor Herdr agents remotely from your phone, a mobile web app for Android/iOS smartphones with push notifications, QR setup, and multi-computer relays over Cloudflare, WebRTC or Tailscale connections.
 - **[ZuzooVn/machine-learning-for-software-engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers)** — A complete daily plan for studying to become a machine learning engineer.
+- **[p-e-w/heretic](https://github.com/p-e-w/heretic)** — `(archived)` Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 
 ## 🖥️ desktop/cli-apps (52)
 
@@ -429,7 +430,7 @@ Golang libs
 - **[uber-go/guide](https://github.com/uber-go/guide)** — The Uber Go Style Guide.
 - **[roneli/goqux](https://github.com/roneli/goqux)** — Library for simple CRUD, scanning & pagination using query builder in golang
 
-## 📟hack-&-devices (19)
+## 📟 hack-&-devices (19)
 
 - **[RamboRogers/rfhunter](https://github.com/RamboRogers/rfhunter)** — RFHunter is a device to find hidden Cameras at AirBNBs
 - **[hybridgroup/go-haystack](https://github.com/hybridgroup/go-haystack)** — Track personal Bluetooth devices via Apple's "Find My" network using OpenHaystack and Macless-Haystack with tools written in Go/TinyGo. No Apple hardware required! Build your own beacon using Xiao-BLE, ESP32-C3/S3, & many other boards.
@@ -633,7 +634,7 @@ MCP Tools
 - **[ai-tools-all/grep_app_mcp](https://github.com/ai-tools-all/grep_app_mcp)** — MCP for grep.app
 - **[petarov/starghlist](https://github.com/petarov/starghlist)** — MCP server to manage your GitHub starred repositories and lists
 
-## 📱mdm (12)
+## 📱 mdm (12)
 
 - **[microsoftconnect/ms-intune-app-sdk-ios](https://github.com/microsoftconnect/ms-intune-app-sdk-ios)** — Intune App SDK for iOS enables data protection and mobile app management features in iOS mobile apps with Microsoft Intune
 - **[micromdm/nanomdm](https://github.com/micromdm/nanomdm)** — NanoMDM is a minimalist Apple MDM server and library heavily inspired by MicroMDM
@@ -648,7 +649,7 @@ MCP Tools
 - **[micromdm/micromdm](https://github.com/micromdm/micromdm)** — Mobile Device Management server
 - **[fleetdm/fleet](https://github.com/fleetdm/fleet)** — Open device management
 
-## 🎸music-audio (17)
+## 🎸 music-audio (17)
 
 Audio tools and music making
 
@@ -718,7 +719,7 @@ Services and platforms - runnable on Docker or VPS
 - **[traefik/traefik](https://github.com/traefik/traefik)** — The Cloud Native Application Proxy
 - **[pgsty/silo](https://github.com/pgsty/silo)** — S3-Compatible Object Storage. A MinIO fork maintained by PGSTY
 
-## 👾 re-game (12)
+## 👾 re-game (13)
 
 rewrite/recomp/decomp games
 
@@ -734,6 +735,7 @@ rewrite/recomp/decomp games
 - **[Pyrdacor/freeserf.net](https://github.com/Pyrdacor/freeserf.net)** — Settlers 1 clone written in C#
 - **[grovdata/RodLegacy](https://github.com/grovdata/RodLegacy)** — A modern reimplementation of Street Rod 1&2
 - **[OpenDUNE/OpenDUNE](https://github.com/OpenDUNE/OpenDUNE)** — DUNE, REINVENTED
+- **[opengaming/osgameclones](https://github.com/opengaming/osgameclones)** — Open Source Clones of Popular Games
 
 ## 🦀 rust-dev (2)
 
@@ -742,7 +744,7 @@ rust libs, tools, learn
 - **[ferrous-systems/rust-training](https://github.com/ferrous-systems/rust-training)** — Learning materials for the Rust Training courses by Ferrous Systems
 - **[microsoft/RustTraining](https://github.com/microsoft/RustTraining)** — Beginner, advanced, expert level Rust training material
 
-## 🕸️ web-dev (62)
+## 🕸️ web-dev (63)
 
 js/typescript libs and other web frameworks
 
@@ -808,32 +810,28 @@ js/typescript libs and other web frameworks
 - **[jsfiddle/togetherjs](https://github.com/jsfiddle/togetherjs)** — A service for your website that makes it surprisingly easy to collaborate in real-time.
 - **[chartist-js/chartist](https://github.com/chartist-js/chartist)** — Simple responsive charts
 - **[cheeriojs/cheerio](https://github.com/cheeriojs/cheerio)** — The fast, flexible, and elegant library for parsing and manipulating HTML and XML.
+- **[franciscop/server](https://github.com/franciscop/server)** — :desktop_computer: Simple and powerful server for Node.js
 
-## Other (134)
+## Other (122)
 
 - **[kazu-yamamoto/pgpdump](https://github.com/kazu-yamamoto/pgpdump)** — A PGP packet visualizer
-- **[ValyriaTear/ValyriaTear](https://github.com/ValyriaTear/ValyriaTear)** — Open Source J-RPG (Based on the Hero of Allacrost engine)
 - **[nullptrlabs/pgmodeler](https://github.com/nullptrlabs/pgmodeler)** — Open-source data modeling tool designed for PostgreSQL. No more typing DDL commands. Let pgModeler do the work for you!
 - **[jedisct1/libsodium](https://github.com/jedisct1/libsodium)** — A modern, portable, easy to use crypto library.
 - **[Blizzard/s2protocol](https://github.com/Blizzard/s2protocol)** — Python library to decode StarCraft II replay protocols
 - **[clippyjs/clippy.js](https://github.com/clippyjs/clippy.js)** — Add Clippy or his friends to any website for instant nostalgia.
 - **[lapo-luchini/asn1js](https://github.com/lapo-luchini/asn1js)** — JavaScript generic ASN.1 parser
 - **[glfw/glfw](https://github.com/glfw/glfw)** — A multi-platform library for OpenGL, OpenGL ES, Vulkan, window and input
-- **[medialize/URI.js](https://github.com/medialize/URI.js)** — Javascript URL mutation library
 - **[adambard/learnxinyminutes-docs](https://github.com/adambard/learnxinyminutes-docs)** — Code documentation written as code! How novel and totally my idea!
 - **[zerotier/ZeroTierOne](https://github.com/zerotier/ZeroTierOne)** — A Smart Ethernet Switch for Earth
 - **[greensock/GSAP](https://github.com/greensock/GSAP)** — GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web
-- **[verekia/initializr](https://github.com/verekia/initializr)** — HTML5 Boilerplate Build Tool
 - **[zzzprojects/sqlfiddle](https://github.com/zzzprojects/sqlfiddle)**
 - **[EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books)** — :books: Freely available programming books
 - **[jstherightway/js-the-right-way](https://github.com/jstherightway/js-the-right-way)** — An easy-to-read, quick reference for JS best practices, accepted coding standards, and links around the Web
-- **[pump-io/pump.io](https://github.com/pump-io/pump.io)** — Social server with an ActivityStreams API
 - **[framework7io/framework7](https://github.com/framework7io/framework7)** — Full featured HTML framework for building iOS & Android apps
 - **[interagent/http-api-design](https://github.com/interagent/http-api-design)** — HTTP API design guide extracted from work on the Heroku Platform API
 - **[hoodiehq/hoodie](https://github.com/hoodiehq/hoodie)** — :dog: The Offline First JavaScript Backend
 - **[geraintluff/tv4](https://github.com/geraintluff/tv4)** — Tiny Validator for JSON Schema v4
 - **[gka/chroma.js](https://github.com/gka/chroma.js)** — JavaScript library for all kinds of color manipulations
-- **[claritylab/lucida](https://github.com/claritylab/lucida)** — Speech and Vision Based Intelligent Personal Assistant
 - **[0xAX/linux-insides](https://github.com/0xAX/linux-insides)** — A book-in-progress about the Linux kernel and its insides.
 - **[wsargent/docker-cheat-sheet](https://github.com/wsargent/docker-cheat-sheet)** — Docker Cheat Sheet
 - **[h2o/h2o](https://github.com/h2o/h2o)** — H2O - the optimized HTTP/1, HTTP/2, HTTP/3 server
@@ -848,8 +846,6 @@ js/typescript libs and other web frameworks
 - **[miki151/keeperrl](https://github.com/miki151/keeperrl)** — Source code of KeeperRL
 - **[JuanPotato/Legofy](https://github.com/JuanPotato/Legofy)** — Make images look as if they are made out of 1x1 LEGO blocks
 - **[sharpbracket/redshift](https://github.com/sharpbracket/redshift)** — `(archived)` Redshift adjusts the color temperature of your screen according to your surroundings. This may help your eyes hurt less if you are working in front of the screen at night.
-- **[opengaming/osgameclones](https://github.com/opengaming/osgameclones)** — Open Source Clones of Popular Games
-- **[0ad/0ad](https://github.com/0ad/0ad)** — `(archived)` [DEPRECATED] Git mirror of the 0 A.D. SVN source code (migrated to https://gitea.wildfiregames.com on August 20th 2024)
 - **[slact/nchan](https://github.com/slact/nchan)** — Fast, horizontally scalable, multiprocess pub/sub queuing server and proxy for HTTP, long-polling, Websockets and EventSource (SSE), powered by Nginx.
 - **[jlevy/og-equity-compensation](https://github.com/jlevy/og-equity-compensation)** — Stock options, RSUs, taxes — read the latest edition: www.holloway.com/ec
 - **[Keith-S-Thompson/how-to-c-response](https://github.com/Keith-S-Thompson/how-to-c-response)** — A critique of "How to C in 2016"
@@ -881,7 +877,6 @@ js/typescript libs and other web frameworks
 - **[atomashpolskiy/bt](https://github.com/atomashpolskiy/bt)** — BitTorrent library and client with DHT, magnet links, encryption and more
 - **[keon/algorithms](https://github.com/keon/algorithms)** — Minimal examples of data structures and algorithms in Python
 - **[jmapio/jmap](https://github.com/jmapio/jmap)** — JSON Meta Application Protocol Specification (JMAP)
-- **[gendotnew/ai](https://github.com/gendotnew/ai)**
 - **[ranapat/tasksf](https://github.com/ranapat/tasksf)** — Simple tasks manager factory
 - **[ranapat/ely](https://github.com/ranapat/ely)** — Emit Light and Yell
 - **[cisagov/pshtt](https://github.com/cisagov/pshtt)** — Scan domains and return data based on HTTPS best practices
@@ -892,13 +887,9 @@ js/typescript libs and other web frameworks
 - **[bokub/chalk-animation](https://github.com/bokub/chalk-animation)** — :clapper: Colorful animations in terminal output
 - **[Zheaoli/awesome-coins](https://github.com/Zheaoli/awesome-coins)** — ₿ A guide (for humans!) to cryto-currencies and their algos.
 - **[mbeaudru/modern-js-cheatsheet](https://github.com/mbeaudru/modern-js-cheatsheet)** — Cheatsheet for the JavaScript knowledge you will frequently encounter in modern projects.
-- **[graphql/graphql-playground](https://github.com/graphql/graphql-playground)** — `(archived)` 🎮 GraphQL IDE for better development workflows (GraphQL Subscriptions, interactive docs & collaboration)
-- **[Shopify/draggable](https://github.com/Shopify/draggable)** — `(archived)` The JavaScript Drag & Drop library your grandparents warned you about.
 - **[HelloZeroNet/ZeroNet](https://github.com/HelloZeroNet/ZeroNet)** — ZeroNet - Decentralized websites using Bitcoin crypto and BitTorrent network
 - **[fogleman/primitive](https://github.com/fogleman/primitive)** — Reproducing images with geometric primitives.
 - **[mfornos/awesome-microservices](https://github.com/mfornos/awesome-microservices)** — A curated list of Microservice Architecture related principles and technologies.
-- **[openalpr/openalpr](https://github.com/openalpr/openalpr)** — Automatic License Plate Recognition library
-- **[franciscop/server](https://github.com/franciscop/server)** — :desktop_computer: Simple and powerful server for Node.js
 - **[liabru/matter-js](https://github.com/liabru/matter-js)** — a 2D rigid body physics engine for the web ▲● ■
 - **[russellsamora/scrollama](https://github.com/russellsamora/scrollama)** — Scrollytelling with IntersectionObserver.
 - **[OpenGenus/cosmos](https://github.com/OpenGenus/cosmos)** — World's largest Contributor driven code dataset | Used in Quark Search Engine, @OpenGenus IQ, OpenGenus Visual Project
