@@ -9,15 +9,15 @@ All of your starred Github projects in one list. You never check on them anyway.
 
 - [How to use](#how-to-use)
 - [Star Lists](#star-lists)
-  - [🖲 AI (82)](#-ai-82)
+  - [🖲 AI (83)](#-ai-83)
   - [🖥️ desktop/cli-apps (52)](#️-desktopcli-apps-52)
   - [🛠️ dev-tools (64)](#️-dev-tools-64)
-  - [🕹️ gfx-&-game-dev (95)](#️-gfx--game-dev-95)
+  - [🕹️ gfx-&-game-dev (96)](#️-gfx--game-dev-96)
   - [🩵 go-dev (65)](#-go-dev-65)
   - [📟 hack-&-devices (19)](#-hack--devices-19)
   - [☕️ java-dev (73)](#️-java-dev-73)
   - [💡 knowledge (84)](#-knowledge-84)
-  - [🤖 MCP (10)](#-mcp-10)
+  - [🤖 MCP (11)](#-mcp-11)
   - [📱 mdm (12)](#-mdm-12)
   - [🎸 music-audio (17)](#-music-audio-17)
   - [📦 platforms (43)](#-platforms-43)
@@ -47,7 +47,7 @@ All of your starred Github projects in one list. You never check on them anyway.
 5. The workflow regenerates `README.md` with your public star lists and commits it back to `main`.
 # Star Lists
 
-## 🖲 AI (82)
+## 🖲 AI (83)
 
 LLMs, ML, RL, etc.
 
@@ -66,7 +66,7 @@ LLMs, ML, RL, etc.
 - **[meta-llama/llama](https://github.com/meta-llama/llama)** — Inference code for Llama models
 - **[mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)** — Universal LLM Deployment Engine with ML Compilation
 - **[bigscience-workshop/petals](https://github.com/bigscience-workshop/petals)** — 🌸 Run LLMs at home, BitTorrent-style. Fine-tuning and inference up to 10x faster than offloading
-- **[ollama/ollama](https://github.com/ollama/ollama)** — Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- **[ollama/ollama](https://github.com/ollama/ollama)** — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 - **[Nixtla/statsforecast](https://github.com/Nixtla/statsforecast)** — Lightning ⚡️ fast forecasting with statistical and econometric models.
 - **[abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)** — Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)
 - **[lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)** — Focus on prompting and generating
@@ -133,6 +133,7 @@ LLMs, ML, RL, etc.
 - **[0cv/herdr-mobile-relay](https://github.com/0cv/herdr-mobile-relay)** — Approve and monitor Herdr agents remotely from your phone, a mobile web app for Android/iOS smartphones with push notifications, QR setup, and multi-computer relays over Cloudflare, WebRTC or Tailscale connections.
 - **[ZuzooVn/machine-learning-for-software-engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers)** — A complete daily plan for studying to become a machine learning engineer.
 - **[p-e-w/heretic](https://github.com/p-e-w/heretic)** — `(archived)` Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
+- **[xigh/open-weight-models](https://github.com/xigh/open-weight-models)** — Curated list of open-weight AI models with commercially exploitable licenses, verified benchmarks, and no EU restrictions.
 
 ## 🖥️ desktop/cli-apps (52)
 
@@ -260,7 +261,7 @@ Tools and frameworks - language independent
 - **[lysyi3m/macos-terminal-themes](https://github.com/lysyi3m/macos-terminal-themes)** — Color schemes for default macOS Terminal.app
 - **[usebruno/bruno](https://github.com/usebruno/bruno)** — Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)
 
-## 🕹️ gfx-&-game-dev (95)
+## 🕹️ gfx-&-game-dev (96)
 
 Various gamedev libs, frameworks or complete games
 
@@ -359,6 +360,7 @@ Various gamedev libs, frameworks or complete games
 - **[dday9/t-pico](https://github.com/dday9/t-pico)** — Minimal CSS Framework for semantic HTML forked from PicoCSS
 - **[toji/gl-matrix](https://github.com/toji/gl-matrix)** — Javascript Matrix and Vector library for High Performance WebGL apps
 - **[processing/p5.js](https://github.com/processing/p5.js)** — p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org
+- **[vitaminclaude/voidstruck](https://github.com/vitaminclaude/voidstruck)** — A whole procedural galaxy in one 299 kB HTML file: fly, land, walk, mine, trade and find your way home. A story with three endings and a synthesised soundtrack. No downloads, no assets. Play in the browser.
 
 ## 🩵 go-dev (65)
 
@@ -476,7 +478,7 @@ Java libs
 - **[nickd3000/minvio](https://github.com/nickd3000/minvio)** — Processing-style sketches in plain Java. Minvio handles the window + draw loop so you can focus on graphics and experiments.
 - **[baomidou/mybatis-plus](https://github.com/baomidou/mybatis-plus)** — An powerful enhanced toolkit of MyBatis for simplify development
 - **[dbeaver/dbeaver](https://github.com/dbeaver/dbeaver)** — Free universal database tool and SQL client
-- **[uber/NullAway](https://github.com/uber/NullAway)** — A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
+- **[apache/nullaway](https://github.com/apache/nullaway)** — A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
 - **[Hakky54/ayza](https://github.com/Hakky54/ayza)** — 🔐 An SSL library for configuring http client or server. Rich with features such as hot reloading ssl and trusting additional certificates during runtime, combining multiple keystores, loading pem files and os/jdk certificates, logging certificate information during ssl handshake, bypassing ssl configuration from other libraries and more
 - **[Auties00/Cobalt](https://github.com/Auties00/Cobalt)** — Standalone unofficial fully-featured Whatsapp Web and Mobile API for Java and Kotlin
 - **[OpenHFT/Chronicle-Bytes](https://github.com/OpenHFT/Chronicle-Bytes)** — Chronicle Bytes has a similar purpose to Java NIO's ByteBuffer with many extensions
@@ -619,7 +621,7 @@ Books, data, lists, recipes, etc.
 - **[getify/You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS)** — A book series (2 published editions) on the JS language.
 - **[palatable/lambda](https://github.com/palatable/lambda)** — Functional patterns for Java
 
-## 🤖 MCP (10)
+## 🤖 MCP (11)
 
 MCP Tools
 
@@ -633,6 +635,7 @@ MCP Tools
 - **[centralmind/gateway](https://github.com/centralmind/gateway)** — Universal MCP-Server for your Databases optimized for LLMs and AI-Agents.
 - **[ai-tools-all/grep_app_mcp](https://github.com/ai-tools-all/grep_app_mcp)** — MCP for grep.app
 - **[petarov/starghlist](https://github.com/petarov/starghlist)** — MCP server to manage your GitHub starred repositories and lists
+- **[rkhalil38/calmcp](https://github.com/rkhalil38/calmcp)** — A stateless MCP server for CalDAV/CardDAV operations (Radicale, Baikal, etc.).
 
 ## 📱 mdm (12)
 
@@ -823,7 +826,7 @@ js/typescript libs and other web frameworks
 - **[glfw/glfw](https://github.com/glfw/glfw)** — A multi-platform library for OpenGL, OpenGL ES, Vulkan, window and input
 - **[adambard/learnxinyminutes-docs](https://github.com/adambard/learnxinyminutes-docs)** — Code documentation written as code! How novel and totally my idea!
 - **[zerotier/ZeroTierOne](https://github.com/zerotier/ZeroTierOne)** — A Smart Ethernet Switch for Earth
-- **[greensock/GSAP](https://github.com/greensock/GSAP)** — GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web
+- **[greensock/GSAP](https://github.com/greensock/GSAP)** — GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.
 - **[zzzprojects/sqlfiddle](https://github.com/zzzprojects/sqlfiddle)**
 - **[EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books)** — :books: Freely available programming books
 - **[jstherightway/js-the-right-way](https://github.com/jstherightway/js-the-right-way)** — An easy-to-read, quick reference for JS best practices, accepted coding standards, and links around the Web
