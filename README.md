@@ -12,19 +12,19 @@ All of your starred Github projects in one list. You never check on them anyway.
   - [🖲 AI (83)](#-ai-83)
   - [🖥️ desktop/cli-apps (52)](#️-desktopcli-apps-52)
   - [🛠️ dev-tools (64)](#️-dev-tools-64)
-  - [🕹️ gfx-&-game-dev (96)](#️-gfx--game-dev-96)
+  - [🕹️ gfx-&-game-dev (98)](#️-gfx--game-dev-98)
   - [🩵 go-dev (65)](#-go-dev-65)
   - [📟 hack-&-devices (19)](#-hack--devices-19)
   - [☕️ java-dev (73)](#️-java-dev-73)
-  - [💡 knowledge (84)](#-knowledge-84)
+  - [💡 knowledge (85)](#-knowledge-85)
   - [🤖 MCP (11)](#-mcp-11)
-  - [📱 mdm (12)](#-mdm-12)
+  - [📱 mdm (13)](#-mdm-13)
   - [🎸 music-audio (17)](#-music-audio-17)
   - [📦 platforms (43)](#-platforms-43)
   - [👾 re-game (13)](#-re-game-13)
   - [🦀 rust-dev (2)](#-rust-dev-2)
-  - [🕸️ web-dev (63)](#️-web-dev-63)
-  - [Other (122)](#other-122)
+  - [🕸️ web-dev (60)](#️-web-dev-60)
+  - [Other (117)](#other-117)
 
 # How to use
 
@@ -87,7 +87,7 @@ LLMs, ML, RL, etc.
 - **[deepseek-ai/DeepSeek-LLM](https://github.com/deepseek-ai/DeepSeek-LLM)** — DeepSeek LLM: Let there be answers
 - **[openai/whisper](https://github.com/openai/whisper)** — Robust Speech Recognition via Large-Scale Weak Supervision
 - **[lmstudio-ai/lms](https://github.com/lmstudio-ai/lms)** — LM Studio CLI
-- **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+- **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 - **[nari-labs/dia](https://github.com/nari-labs/dia)** — A TTS model capable of generating ultra-realistic dialogue in one pass.
 - **[voideditor/void](https://github.com/voideditor/void)** — `(archived)`
 - **[devoxx/DevoxxGenieIDEAPlugin](https://github.com/devoxx/DevoxxGenieIDEAPlugin)** — DevoxxGenie is an agentic plugin for IntelliJ IDEA that uses local LLM's (Ollama, LMStudio, GPT4All, Jan and Llama.cpp) and Cloud based LLMs to help review, test, explain your project code. Latest version now also supports Spec Driven Development with CLI Runners.
@@ -119,7 +119,7 @@ LLMs, ML, RL, etc.
 - **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** — Hundreds of models & providers. One command to find what runs on your hardware.
 - **[ggozad/oterm](https://github.com/ggozad/oterm)** — the terminal client for LLMs
 - **[odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus)** — Self-hosted AI workspace.
-- **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** — AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+- **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 - **[Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)** — The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
 - **[ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search)** — The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.
 - **[earendil-works/pi](https://github.com/earendil-works/pi)** — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
@@ -261,7 +261,7 @@ Tools and frameworks - language independent
 - **[lysyi3m/macos-terminal-themes](https://github.com/lysyi3m/macos-terminal-themes)** — Color schemes for default macOS Terminal.app
 - **[usebruno/bruno](https://github.com/usebruno/bruno)** — Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)
 
-## 🕹️ gfx-&-game-dev (96)
+## 🕹️ gfx-&-game-dev (98)
 
 Various gamedev libs, frameworks or complete games
 
@@ -361,6 +361,8 @@ Various gamedev libs, frameworks or complete games
 - **[toji/gl-matrix](https://github.com/toji/gl-matrix)** — Javascript Matrix and Vector library for High Performance WebGL apps
 - **[processing/p5.js](https://github.com/processing/p5.js)** — p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org
 - **[vitaminclaude/voidstruck](https://github.com/vitaminclaude/voidstruck)** — A whole procedural galaxy in one 299 kB HTML file: fly, land, walk, mine, trade and find your way home. A story with three endings and a synthesised soundtrack. No downloads, no assets. Play in the browser.
+- **[fogleman/primitive](https://github.com/fogleman/primitive)** — Reproducing images with geometric primitives.
+- **[yoannmoinet/nipplejs](https://github.com/yoannmoinet/nipplejs)** — :video_game: A virtual joystick for touch capable interfaces.
 
 ## 🩵 go-dev (65)
 
@@ -532,7 +534,7 @@ Java libs
 - **[runningcode/gradle-doctor](https://github.com/runningcode/gradle-doctor)** — The right prescription for your Gradle build.
 - **[palatable/lambda](https://github.com/palatable/lambda)** — Functional patterns for Java
 
-## 💡 knowledge (84)
+## 💡 knowledge (85)
 
 Books, data, lists, recipes, etc.
 
@@ -620,6 +622,7 @@ Books, data, lists, recipes, etc.
 - **[ericdrowell/BigOCheatSheet](https://github.com/ericdrowell/BigOCheatSheet)**
 - **[getify/You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS)** — A book series (2 published editions) on the JS language.
 - **[palatable/lambda](https://github.com/palatable/lambda)** — Functional patterns for Java
+- **[EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books)** — :books: Freely available programming books
 
 ## 🤖 MCP (11)
 
@@ -637,7 +640,7 @@ MCP Tools
 - **[petarov/starghlist](https://github.com/petarov/starghlist)** — MCP server to manage your GitHub starred repositories and lists
 - **[rkhalil38/calmcp](https://github.com/rkhalil38/calmcp)** — A stateless MCP server for CalDAV/CardDAV operations (Radicale, Baikal, etc.).
 
-## 📱 mdm (12)
+## 📱 mdm (13)
 
 - **[microsoftconnect/ms-intune-app-sdk-ios](https://github.com/microsoftconnect/ms-intune-app-sdk-ios)** — Intune App SDK for iOS enables data protection and mobile app management features in iOS mobile apps with Microsoft Intune
 - **[micromdm/nanomdm](https://github.com/micromdm/nanomdm)** — NanoMDM is a minimalist Apple MDM server and library heavily inspired by MicroMDM
@@ -651,6 +654,7 @@ MCP Tools
 - **[munki/munki](https://github.com/munki/munki)** — Managed software installation for macOS —
 - **[micromdm/micromdm](https://github.com/micromdm/micromdm)** — Mobile Device Management server
 - **[fleetdm/fleet](https://github.com/fleetdm/fleet)** — Open device management
+- **[Benicio-vonFelten/OMDM](https://github.com/Benicio-vonFelten/OMDM)** — Self-hosted MDM for Macs, iPhones, iPads and Windows PCs
 
 ## 🎸 music-audio (17)
 
@@ -747,7 +751,7 @@ rust libs, tools, learn
 - **[ferrous-systems/rust-training](https://github.com/ferrous-systems/rust-training)** — Learning materials for the Rust Training courses by Ferrous Systems
 - **[microsoft/RustTraining](https://github.com/microsoft/RustTraining)** — Beginner, advanced, expert level Rust training material
 
-## 🕸️ web-dev (63)
+## 🕸️ web-dev (60)
 
 js/typescript libs and other web frameworks
 
@@ -789,8 +793,6 @@ js/typescript libs and other web frameworks
 - **[rough-stuff/rough](https://github.com/rough-stuff/rough)** — Create graphics with a hand-drawn, sketchy, appearance
 - **[shipshapecode/shepherd](https://github.com/shipshapecode/shepherd)** — Guide your users through a tour of your app
 - **[akveo/eva-icons](https://github.com/akveo/eva-icons)** — A pack of more than 480 beautifully crafted Open Source icons. SVG, Sketch, Web Font and Animations support.
-- **[jarek-foksa/xel](https://github.com/jarek-foksa/xel)** — Xel - Widget toolkit for building native-like Electron and Web apps
-- **[yoannmoinet/nipplejs](https://github.com/yoannmoinet/nipplejs)** — :video_game: A virtual joystick for touch capable interfaces.
 - **[pmndrs/react-spring](https://github.com/pmndrs/react-spring)** — ✌️ A spring physics based React animation library
 - **[Tonejs/Tone.js](https://github.com/Tonejs/Tone.js)** — A Web Audio framework for making interactive music in the browser.
 - **[kevincennis/TinyMusic](https://github.com/kevincennis/TinyMusic)** — A simple, lightweight music synth/sequencer in JavaScript using the Web Audio API.
@@ -804,7 +806,6 @@ js/typescript libs and other web frameworks
 - **[hakimel/Meny](https://github.com/hakimel/Meny)** — A three dimensional and space effecient menu
 - **[romeovs/creep](https://github.com/romeovs/creep)** — a pretty sweet 4px wide pixel font.
 - **[NUKnightLab/TimelineJS](https://github.com/NUKnightLab/TimelineJS)** — `(archived)` TimelineJS: A Storytelling Timeline built in JavaScript.
-- **[bitwiseshiftleft/sjcl](https://github.com/bitwiseshiftleft/sjcl)** — [DEPRECATED] Stanford Javascript Crypto Library
 - **[picocss/pico](https://github.com/picocss/pico)** — `(archived)` Minimal CSS Framework for semantic HTML
 - **[dbohdan/classless-css](https://github.com/dbohdan/classless-css)** — A list of classless CSS themes/frameworks with screenshots
 - **[iconify/iconify](https://github.com/iconify/iconify)** — Universal icon framework. One syntax for FontAwesome, Material Design Icons, DashIcons, Feather Icons, EmojiOne, Noto Emoji and many other open source icon sets (over 200 icon sets and ~300k icons). SVG framework, React, Vue and Svelte components!
@@ -815,7 +816,7 @@ js/typescript libs and other web frameworks
 - **[cheeriojs/cheerio](https://github.com/cheeriojs/cheerio)** — The fast, flexible, and elegant library for parsing and manipulating HTML and XML.
 - **[franciscop/server](https://github.com/franciscop/server)** — :desktop_computer: Simple and powerful server for Node.js
 
-## Other (122)
+## Other (117)
 
 - **[kazu-yamamoto/pgpdump](https://github.com/kazu-yamamoto/pgpdump)** — A PGP packet visualizer
 - **[nullptrlabs/pgmodeler](https://github.com/nullptrlabs/pgmodeler)** — Open-source data modeling tool designed for PostgreSQL. No more typing DDL commands. Let pgModeler do the work for you!
@@ -828,7 +829,6 @@ js/typescript libs and other web frameworks
 - **[zerotier/ZeroTierOne](https://github.com/zerotier/ZeroTierOne)** — A Smart Ethernet Switch for Earth
 - **[greensock/GSAP](https://github.com/greensock/GSAP)** — GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.
 - **[zzzprojects/sqlfiddle](https://github.com/zzzprojects/sqlfiddle)**
-- **[EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books)** — :books: Freely available programming books
 - **[jstherightway/js-the-right-way](https://github.com/jstherightway/js-the-right-way)** — An easy-to-read, quick reference for JS best practices, accepted coding standards, and links around the Web
 - **[framework7io/framework7](https://github.com/framework7io/framework7)** — Full featured HTML framework for building iOS & Android apps
 - **[interagent/http-api-design](https://github.com/interagent/http-api-design)** — HTTP API design guide extracted from work on the Heroku Platform API
@@ -883,15 +883,12 @@ js/typescript libs and other web frameworks
 - **[ranapat/tasksf](https://github.com/ranapat/tasksf)** — Simple tasks manager factory
 - **[ranapat/ely](https://github.com/ranapat/ely)** — Emit Light and Yell
 - **[cisagov/pshtt](https://github.com/cisagov/pshtt)** — Scan domains and return data based on HTTPS best practices
-- **[sdmg15/Best-websites-a-programmer-should-visit](https://github.com/sdmg15/Best-websites-a-programmer-should-visit)** — `(archived)` :link: Some useful websites for programmers.
 - **[veltman/flubber](https://github.com/veltman/flubber)** — Tools for smoother shape animations.
 - **[cs231n/cs231n.github.io](https://github.com/cs231n/cs231n.github.io)** — Public facing notes page
 - **[public-apis/public-apis](https://github.com/public-apis/public-apis)** — A collective list of free APIs
 - **[bokub/chalk-animation](https://github.com/bokub/chalk-animation)** — :clapper: Colorful animations in terminal output
 - **[Zheaoli/awesome-coins](https://github.com/Zheaoli/awesome-coins)** — ₿ A guide (for humans!) to cryto-currencies and their algos.
 - **[mbeaudru/modern-js-cheatsheet](https://github.com/mbeaudru/modern-js-cheatsheet)** — Cheatsheet for the JavaScript knowledge you will frequently encounter in modern projects.
-- **[HelloZeroNet/ZeroNet](https://github.com/HelloZeroNet/ZeroNet)** — ZeroNet - Decentralized websites using Bitcoin crypto and BitTorrent network
-- **[fogleman/primitive](https://github.com/fogleman/primitive)** — Reproducing images with geometric primitives.
 - **[mfornos/awesome-microservices](https://github.com/mfornos/awesome-microservices)** — A curated list of Microservice Architecture related principles and technologies.
 - **[liabru/matter-js](https://github.com/liabru/matter-js)** — a 2D rigid body physics engine for the web ▲● ■
 - **[russellsamora/scrollama](https://github.com/russellsamora/scrollama)** — Scrollytelling with IntersectionObserver.
@@ -920,7 +917,6 @@ js/typescript libs and other web frameworks
 - **[mermaid-js/mermaid](https://github.com/mermaid-js/mermaid)** — Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown
 - **[skorokithakis/expounder](https://github.com/skorokithakis/expounder)** — A library for explaining things in HTML.
 - **[aaronjanse/dns-over-wikipedia](https://github.com/aaronjanse/dns-over-wikipedia)** — Redirect `.idk` domains using Wikipedia
-- **[lucperkins/rek](https://github.com/lucperkins/rek)** — An easy HTTP client for Go. Inspired by the immortal Requests.
 - **[sonictruth/vr-dos](https://github.com/sonictruth/vr-dos)** — 💾 Virtual Reality DOS
 - **[goplus/xgo](https://github.com/goplus/xgo)** — XGo is a programming language that reads like plain English. But it's also incredibly powerful — it lets you leverage assets from C/C++, Go, Python, and JavaScript/TypeScript, creating a unified software engineering ecosystem. Our vision is to enable everyone to become a builder of the world.
 - **[naptha/tesseract.js](https://github.com/naptha/tesseract.js)** — Pure Javascript OCR for more than 100 Languages 📖🎉🖥
