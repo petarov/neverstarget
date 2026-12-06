@@ -17,7 +17,7 @@ All of your starred Github projects in one list. You never check on them anyway.
   - [📟 hack-&-devices (19)](#-hack--devices-19)
   - [☕️ java-dev (73)](#️-java-dev-73)
   - [💡 knowledge (85)](#-knowledge-85)
-  - [🤖 MCP (11)](#-mcp-11)
+  - [🤖 MCP (12)](#-mcp-12)
   - [📱 mdm (13)](#-mdm-13)
   - [🎸 music-audio (17)](#-music-audio-17)
   - [📦 platforms (43)](#-platforms-43)
@@ -601,7 +601,7 @@ Books, data, lists, recipes, etc.
 - **[cxxr/better-java](https://github.com/cxxr/better-java)** — Resources for writing modern Java
 - **[binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability)** — The Patterns of Scalable, Reliable, and Performant Large-Scale Systems
 - **[slikts/concurrency-glossary](https://github.com/slikts/concurrency-glossary)** — 🦑 Informal definitions of terms used in concurrency modeling
-- **[karan/Projects](https://github.com/karan/Projects)** — :page_with_curl: A list of practical projects that anyone can solve in any programming language.
+- **[karan/Projects](https://github.com/karan/Projects)** — `(archived)` :page_with_curl: A list of practical projects that anyone can solve in any programming language.
 - **[Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code)** — Coding articles to level up your development skills
 - **[chubin/cheat.sh](https://github.com/chubin/cheat.sh)** — the only cheat sheet you need
 - **[LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words](https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words)** — List of Dirty, Naughty, Obscene, and Otherwise Bad Words
@@ -624,7 +624,7 @@ Books, data, lists, recipes, etc.
 - **[palatable/lambda](https://github.com/palatable/lambda)** — Functional patterns for Java
 - **[EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books)** — :books: Freely available programming books
 
-## 🤖 MCP (11)
+## 🤖 MCP (12)
 
 MCP Tools
 
@@ -639,6 +639,7 @@ MCP Tools
 - **[ai-tools-all/grep_app_mcp](https://github.com/ai-tools-all/grep_app_mcp)** — MCP for grep.app
 - **[petarov/starghlist](https://github.com/petarov/starghlist)** — MCP server to manage your GitHub starred repositories and lists
 - **[rkhalil38/calmcp](https://github.com/rkhalil38/calmcp)** — A stateless MCP server for CalDAV/CardDAV operations (Radicale, Baikal, etc.).
+- **[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** — Agent skills
 
 ## 📱 mdm (13)
 
