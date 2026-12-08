@@ -17,7 +17,7 @@ All of your starred Github projects in one list. You never check on them anyway.
   - [📟 hack-&-devices (19)](#-hack--devices-19)
   - [☕️ java-dev (73)](#️-java-dev-73)
   - [💡 knowledge (85)](#-knowledge-85)
-  - [🤖 MCP (12)](#-mcp-12)
+  - [🤖 MCP & Skills (14)](#-mcp--skills-14)
   - [📱 mdm (13)](#-mdm-13)
   - [🎸 music-audio (17)](#-music-audio-17)
   - [📦 platforms (43)](#-platforms-43)
@@ -624,9 +624,9 @@ Books, data, lists, recipes, etc.
 - **[palatable/lambda](https://github.com/palatable/lambda)** — Functional patterns for Java
 - **[EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books)** — :books: Freely available programming books
 
-## 🤖 MCP (12)
+## 🤖 MCP & Skills (14)
 
-MCP Tools
+MCP Tools and Skills
 
 - **[radiosilence/fastmail-cli](https://github.com/radiosilence/fastmail-cli)** — CLI and MCP server for Fastmail — email, contacts, masked email, attachments, text extraction. JMAP + CardDAV + GraphQL.
 - **[open-webui/open-webui](https://github.com/open-webui/open-webui)** — User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
@@ -640,6 +640,8 @@ MCP Tools
 - **[petarov/starghlist](https://github.com/petarov/starghlist)** — MCP server to manage your GitHub starred repositories and lists
 - **[rkhalil38/calmcp](https://github.com/rkhalil38/calmcp)** — A stateless MCP server for CalDAV/CardDAV operations (Radicale, Baikal, etc.).
 - **[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** — Agent skills
+- **[hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins)** — A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/plugins
+- **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** — 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
 
 ## 📱 mdm (13)
 
