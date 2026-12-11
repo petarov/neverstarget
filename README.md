@@ -11,13 +11,13 @@ All of your starred Github projects in one list. You never check on them anyway.
 - [Star Lists](#star-lists)
   - [🖲 AI (83)](#-ai-83)
   - [🖥️ desktop/cli-apps (52)](#️-desktopcli-apps-52)
-  - [🛠️ dev-tools (64)](#️-dev-tools-64)
+  - [🛠️ dev-tools (65)](#️-dev-tools-65)
   - [🕹️ gfx-&-game-dev (98)](#️-gfx--game-dev-98)
   - [🩵 go-dev (65)](#-go-dev-65)
   - [📟 hack-&-devices (19)](#-hack--devices-19)
   - [☕️ java-dev (73)](#️-java-dev-73)
   - [💡 knowledge (85)](#-knowledge-85)
-  - [🤖 MCP & Skills (14)](#-mcp--skills-14)
+  - [🤖 MCP & Skills (15)](#-mcp--skills-15)
   - [📱 mdm (13)](#-mdm-13)
   - [🎸 music-audio (17)](#-music-audio-17)
   - [📦 platforms (43)](#-platforms-43)
@@ -130,7 +130,7 @@ LLMs, ML, RL, etc.
 - **[firelex/jeff](https://github.com/firelex/jeff)** — Millisecond decisions, any domain: a 0.8B open "System 1" model that picks between your options with calibrated probabilities. One base, swappable LoRA adapters, on your own hardware.
 - **[storytold/craft-anything](https://github.com/storytold/craft-anything)** — Craft Anything: understand how any software works, and craft your own.
 - **[can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)** — ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
-- **[0cv/herdr-mobile-relay](https://github.com/0cv/herdr-mobile-relay)** — Approve and monitor Herdr agents remotely from your phone, a mobile web app for Android/iOS smartphones with push notifications, QR setup, and multi-computer relays over Cloudflare, WebRTC or Tailscale connections.
+- **[0cv/herdr-mobile-relay](https://github.com/0cv/herdr-mobile-relay)** — Approve and monitor Herdr and Rex agents remotely from your phone, a mobile web app for Android/iOS smartphones with push notifications, QR setup, and multi-computer relays over Cloudflare, WebRTC or Tailscale connections.
 - **[ZuzooVn/machine-learning-for-software-engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers)** — A complete daily plan for studying to become a machine learning engineer.
 - **[p-e-w/heretic](https://github.com/p-e-w/heretic)** — `(archived)` Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 - **[xigh/open-weight-models](https://github.com/xigh/open-weight-models)** — Curated list of open-weight AI models with commercially exploitable licenses, verified benchmarks, and no EU restrictions.
@@ -192,7 +192,7 @@ Useful apps or extensions to run on the desktop
 - **[storytold/photocraft](https://github.com/storytold/photocraft)** — PhotoCraft: An open-source photo editor written from scratch in pure Rust
 - **[santinic/how2](https://github.com/santinic/how2)** — AI for the Command Line
 
-## 🛠️ dev-tools (64)
+## 🛠️ dev-tools (65)
 
 Tools and frameworks - language independent
 
@@ -260,6 +260,7 @@ Tools and frameworks - language independent
 - **[libredb/libredb-studio](https://github.com/libredb/libredb-studio)** — One browser tab for PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Redis, SQLite, Couchbase, ClickHouse, Druid, DuckDB, Turso and more. An open-source SQL IDE with SSO, audit trail and AI-assisted queries MIT licensed, with nothing held back behind an enterprise wall.
 - **[lysyi3m/macos-terminal-themes](https://github.com/lysyi3m/macos-terminal-themes)** — Color schemes for default macOS Terminal.app
 - **[usebruno/bruno](https://github.com/usebruno/bruno)** — Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)
+- **[l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)** — The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.
 
 ## 🕹️ gfx-&-game-dev (98)
 
@@ -624,7 +625,7 @@ Books, data, lists, recipes, etc.
 - **[palatable/lambda](https://github.com/palatable/lambda)** — Functional patterns for Java
 - **[EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books)** — :books: Freely available programming books
 
-## 🤖 MCP & Skills (14)
+## 🤖 MCP & Skills (15)
 
 MCP Tools and Skills
 
@@ -642,6 +643,7 @@ MCP Tools and Skills
 - **[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** — Agent skills
 - **[hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins)** — A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/plugins
 - **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** — 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+- **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** — Game-Anything: Play Games. Learn Anything
 
 ## 📱 mdm (13)
 
