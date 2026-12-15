@@ -9,7 +9,7 @@ All of your starred Github projects in one list. You never check on them anyway.
 
 - [How to use](#how-to-use)
 - [Star Lists](#star-lists)
-  - [🖲 AI (83)](#-ai-83)
+  - [🖲 AI (84)](#-ai-84)
   - [🖥️ desktop/cli-apps (52)](#️-desktopcli-apps-52)
   - [🛠️ dev-tools (65)](#️-dev-tools-65)
   - [🕹️ gfx-&-game-dev (98)](#️-gfx--game-dev-98)
@@ -17,7 +17,7 @@ All of your starred Github projects in one list. You never check on them anyway.
   - [📟 hack-&-devices (19)](#-hack--devices-19)
   - [☕️ java-dev (73)](#️-java-dev-73)
   - [💡 knowledge (85)](#-knowledge-85)
-  - [🤖 MCP & Skills (15)](#-mcp--skills-15)
+  - [🤖 MCP & Skills (16)](#-mcp--skills-16)
   - [📱 mdm (13)](#-mdm-13)
   - [🎸 music-audio (17)](#-music-audio-17)
   - [📦 platforms (43)](#-platforms-43)
@@ -47,7 +47,7 @@ All of your starred Github projects in one list. You never check on them anyway.
 5. The workflow regenerates `README.md` with your public star lists and commits it back to `main`.
 # Star Lists
 
-## 🖲 AI (83)
+## 🖲 AI (84)
 
 LLMs, ML, RL, etc.
 
@@ -87,7 +87,7 @@ LLMs, ML, RL, etc.
 - **[deepseek-ai/DeepSeek-LLM](https://github.com/deepseek-ai/DeepSeek-LLM)** — DeepSeek LLM: Let there be answers
 - **[openai/whisper](https://github.com/openai/whisper)** — Robust Speech Recognition via Large-Scale Weak Supervision
 - **[lmstudio-ai/lms](https://github.com/lmstudio-ai/lms)** — LM Studio CLI
-- **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+- **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 - **[nari-labs/dia](https://github.com/nari-labs/dia)** — A TTS model capable of generating ultra-realistic dialogue in one pass.
 - **[voideditor/void](https://github.com/voideditor/void)**
 - **[devoxx/DevoxxGenieIDEAPlugin](https://github.com/devoxx/DevoxxGenieIDEAPlugin)** — DevoxxGenie is an agentic plugin for IntelliJ IDEA that uses local LLM's (Ollama, LMStudio, GPT4All, Jan and Llama.cpp) and Cloud based LLMs to help review, test, explain your project code. Latest version now also supports Spec Driven Development with CLI Runners.
@@ -108,7 +108,7 @@ LLMs, ML, RL, etc.
 - **[apple-aiml-research/ml-sharp](https://github.com/apple-aiml-research/ml-sharp)** — Sharp Monocular View Synthesis in Less Than a Second
 - **[antirez/voxtral.c](https://github.com/antirez/voxtral.c)** — Pure C inference of Mistral Voxtral Realtime 4B speech to text model
 - **[zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw)** — Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀
-- **[mgechev/skillgrade](https://github.com/mgechev/skillgrade)** — "Unit tests" for your agent skills
+- **[mgechev/skillgrade](https://github.com/mgechev/skillgrade)** — Eval harness for AI coding agents
 - **[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)** — Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 - **[Aider-AI/aider](https://github.com/Aider-AI/aider)** — aider is AI pair programming in your terminal
 - **[karpathy/autoresearch](https://github.com/karpathy/autoresearch)** — AI agents running research on single-GPU nanochat training automatically
@@ -134,6 +134,7 @@ LLMs, ML, RL, etc.
 - **[ZuzooVn/machine-learning-for-software-engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers)** — A complete daily plan for studying to become a machine learning engineer.
 - **[p-e-w/heretic](https://github.com/p-e-w/heretic)** — `(archived)` Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 - **[xigh/open-weight-models](https://github.com/xigh/open-weight-models)** — Curated list of open-weight AI models with commercially exploitable licenses, verified benchmarks, and no EU restrictions.
+- **[charmbracelet/crush](https://github.com/charmbracelet/crush)** — Glamourous agentic coding for all 💘
 
 ## 🖥️ desktop/cli-apps (52)
 
@@ -625,7 +626,7 @@ Books, data, lists, recipes, etc.
 - **[palatable/lambda](https://github.com/palatable/lambda)** — Functional patterns for Java
 - **[EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books)** — :books: Freely available programming books
 
-## 🤖 MCP & Skills (15)
+## 🤖 MCP & Skills (16)
 
 MCP Tools and Skills
 
@@ -644,6 +645,7 @@ MCP Tools and Skills
 - **[hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins)** — A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/plugins
 - **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** — 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
 - **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** — Game-Anything: Play Games. Learn Anything
+- **[satyaxbt/reel-skills](https://github.com/satyaxbt/reel-skills)** — 65 video looks for AI agents, each with a proof frame, plus nine showcase videos. Free and open.
 
 ## 📱 mdm (13)
 
@@ -781,7 +783,7 @@ js/typescript libs and other web frameworks
 - **[nostalgic-css/NES.css](https://github.com/nostalgic-css/NES.css)** — NES-style CSS Framework | ファミコン風CSSフレームワーク
 - **[astrit/css.gg](https://github.com/astrit/css.gg)** — 700+ Pure CSS, SVG & Figma UI Icons, 6000+ glyphs, patterns, colors and layouts.
 - **[milligram/milligram](https://github.com/milligram/milligram)** — A minimalist CSS framework.
-- **[tabler/tabler-icons](https://github.com/tabler/tabler-icons)** — A set of over 6500 free MIT-licensed high-quality SVG icons for you to use in your web projects.
+- **[tabler/tabler-icons](https://github.com/tabler/tabler-icons)** — A set of over 7000 free MIT-licensed high-quality SVG icons for you to use in your web projects.
 - **[kognise/water.css](https://github.com/kognise/water.css)** — A drop-in collection of CSS styles to make simple websites just a little nicer
 - **[sbstjn/timesheet.js](https://github.com/sbstjn/timesheet.js)** — JavaScript library for HTML5 & CSS3 time sheets
 - **[troxler/awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks)** — List of awesome CSS frameworks in 2026
