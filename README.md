@@ -15,7 +15,7 @@ All of your starred Github projects in one list. You never check on them anyway.
   - [🕹️ gfx-&-game-dev (98)](#️-gfx--game-dev-98)
   - [🩵 go-dev (65)](#-go-dev-65)
   - [📟 hack-&-devices (19)](#-hack--devices-19)
-  - [☕️ java-dev (73)](#️-java-dev-73)
+  - [☕️ java-dev (74)](#️-java-dev-74)
   - [💡 knowledge (85)](#-knowledge-85)
   - [🤖 MCP & Skills (16)](#-mcp--skills-16)
   - [📱 mdm (13)](#-mdm-13)
@@ -70,7 +70,7 @@ LLMs, ML, RL, etc.
 - **[Nixtla/statsforecast](https://github.com/Nixtla/statsforecast)** — Lightning ⚡️ fast forecasting with statistical and econometric models.
 - **[abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)** — Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)
 - **[lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)** — Focus on prompting and generating
-- **[agno-agi/agno](https://github.com/agno-agi/agno)** — The self-managing agent platform
+- **[agno-agi/agno](https://github.com/agno-agi/agno)** — The proactive agent platform
 - **[karpathy/llm.c](https://github.com/karpathy/llm.c)** — LLM training in simple, raw C/CUDA
 - **[khoj-ai/khoj](https://github.com/khoj-ai/khoj)** — Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.
 - **[open-webui/open-webui](https://github.com/open-webui/open-webui)** — User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
@@ -87,7 +87,7 @@ LLMs, ML, RL, etc.
 - **[deepseek-ai/DeepSeek-LLM](https://github.com/deepseek-ai/DeepSeek-LLM)** — DeepSeek LLM: Let there be answers
 - **[openai/whisper](https://github.com/openai/whisper)** — Robust Speech Recognition via Large-Scale Weak Supervision
 - **[lmstudio-ai/lms](https://github.com/lmstudio-ai/lms)** — LM Studio CLI
-- **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+- **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 - **[nari-labs/dia](https://github.com/nari-labs/dia)** — A TTS model capable of generating ultra-realistic dialogue in one pass.
 - **[voideditor/void](https://github.com/voideditor/void)**
 - **[devoxx/DevoxxGenieIDEAPlugin](https://github.com/devoxx/DevoxxGenieIDEAPlugin)** — DevoxxGenie is an agentic plugin for IntelliJ IDEA that uses local LLM's (Ollama, LMStudio, GPT4All, Jan and Llama.cpp) and Cloud based LLMs to help review, test, explain your project code. Latest version now also supports Spec Driven Development with CLI Runners.
@@ -328,7 +328,7 @@ Various gamedev libs, frameworks or complete games
 - **[rwv/chinese-dos-games](https://github.com/rwv/chinese-dos-games)** — 🎮 Chinese DOS games collections.
 - **[eduard-permyakov/permafrost-engine](https://github.com/eduard-permyakov/permafrost-engine)** — An OpenGL RTS game engine written in C
 - **[flame-engine/flame](https://github.com/flame-engine/flame)** — A Flutter based game engine.
-- **[pixijs/pixijs](https://github.com/pixijs/pixijs)** — The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.
+- **[pixijs/pixijs](https://github.com/pixijs/pixijs)** — The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.
 - **[lichess-org/lila](https://github.com/lichess-org/lila)** — ♞ lichess.org: the forever free, adless and open source chess server ♞
 - **[SFTtech/openage](https://github.com/SFTtech/openage)** — Clone of the Age of Empires II engine 🚀
 - **[endless-sky/endless-sky](https://github.com/endless-sky/endless-sky)** — Space exploration, trading, and combat game.
@@ -361,7 +361,7 @@ Various gamedev libs, frameworks or complete games
 - **[aldegad/sprite-gen](https://github.com/aldegad/sprite-gen)** — Generate clean 2D game sprites & animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases. Codex/Claude skill.
 - **[dday9/t-pico](https://github.com/dday9/t-pico)** — Minimal CSS Framework for semantic HTML forked from PicoCSS
 - **[toji/gl-matrix](https://github.com/toji/gl-matrix)** — Javascript Matrix and Vector library for High Performance WebGL apps
-- **[processing/p5.js](https://github.com/processing/p5.js)** — p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org
+- **[processing/p5.js](https://github.com/processing/p5.js)** — p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 1.x? https://v1.p5js.org
 - **[vitaminclaude/voidstruck](https://github.com/vitaminclaude/voidstruck)** — A whole procedural galaxy in one 299 kB HTML file: fly, land, walk, mine, trade and find your way home. A story with three endings and a synthesised soundtrack. No downloads, no assets. Play in the browser.
 - **[fogleman/primitive](https://github.com/fogleman/primitive)** — Reproducing images with geometric primitives.
 - **[yoannmoinet/nipplejs](https://github.com/yoannmoinet/nipplejs)** — :video_game: A virtual joystick for touch capable interfaces.
@@ -414,7 +414,7 @@ Golang libs
 - **[golang-ui/nuklear](https://github.com/golang-ui/nuklear)** — This project provides Go bindings for nuklear.h — a small ANSI C GUI library.
 - **[revive-lint/revive](https://github.com/revive-lint/revive)** — 🔥 Fast, strict, configurable, extensible, and beautiful linter for Go
 - **[urfave/cli](https://github.com/urfave/cli)** — A declarative, simple, fast, and fun package for building command line tools in Go
-- **[micro/go-micro](https://github.com/micro/go-micro)** — A framework for agents, tools and services
+- **[micro/go-micro](https://github.com/micro/go-micro)** — A framework for apps, agents, and services
 - **[a8m/golang-cheat-sheet](https://github.com/a8m/golang-cheat-sheet)** — An overview of Go syntax and features.
 - **[gonum/gonum](https://github.com/gonum/gonum)** — Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more
 - **[avelino/awesome-go](https://github.com/avelino/awesome-go)** — A curated list of awesome Go frameworks, libraries and software
@@ -458,7 +458,7 @@ Golang libs
 - **[jomjol/AI-on-the-edge-device](https://github.com/jomjol/AI-on-the-edge-device)** — Easy to use device for connecting "old" measuring units (water, power, gas, ...) to the digital world
 - **[devbis/z03mmc](https://github.com/devbis/z03mmc)** — Xiaomi LYWSD03MMC Zigbee Firmware
 
-## ☕️ java-dev (73)
+## ☕️ java-dev (74)
 
 Java libs
 
@@ -535,6 +535,7 @@ Java libs
 - **[gradle/gradle-completion](https://github.com/gradle/gradle-completion)** — Gradle tab completion for bash and zsh
 - **[runningcode/gradle-doctor](https://github.com/runningcode/gradle-doctor)** — The right prescription for your Gradle build.
 - **[palatable/lambda](https://github.com/palatable/lambda)** — Functional patterns for Java
+- **[algox/rulii](https://github.com/algox/rulii)** — Business Rule Engine
 
 ## 💡 knowledge (85)
 
@@ -618,7 +619,7 @@ Books, data, lists, recipes, etc.
 - **[sharkbench/sharkbench](https://github.com/sharkbench/sharkbench)** — Benchmarking programming languages and web frameworks.
 - **[rendercv/rendercv](https://github.com/rendercv/rendercv)** — Resume builder for academics and engineers
 - **[trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge)** — A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.
-- **[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)** — Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.
+- **[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)** — Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.
 - **[dr5hn/countries-states-cities-database](https://github.com/dr5hn/countries-states-cities-database)** — 🌍 Discover our global repository of countries, states, and cities! 🏙️ Get comprehensive data in JSON, SQL, PSQL, SQLSERVER, MONGODB, SQLITE, XML, YAML, and CSV formats. Access ISO2, ISO3 codes, country code, capital, native language, timezones (for countries), and more. #countries #states #cities
 - **[BraveOPotato/NoSignups](https://github.com/BraveOPotato/NoSignups)** — A list of tools that are open-source, in-browser, and require no-signups!
 - **[ericdrowell/BigOCheatSheet](https://github.com/ericdrowell/BigOCheatSheet)**
@@ -660,7 +661,7 @@ MCP Tools and Skills
 - **[rtrouton/profiles](https://github.com/rtrouton/profiles)** — Management profiles for OS X / macOS
 - **[munki/munki](https://github.com/munki/munki)** — Managed software installation for macOS —
 - **[micromdm/micromdm](https://github.com/micromdm/micromdm)** — Mobile Device Management server
-- **[fleetdm/fleet](https://github.com/fleetdm/fleet)** — Open device management
+- **[fleetdm/fleet](https://github.com/fleetdm/fleet)** — AI-native device management for every OS
 - **[Benicio-vonFelten/OMDM](https://github.com/Benicio-vonFelten/OMDM)** — Self-hosted MDM for Macs, iPhones, iPads and Windows PCs
 
 ## 🎸 music-audio (17)
@@ -805,7 +806,7 @@ js/typescript libs and other web frameworks
 - **[kevincennis/TinyMusic](https://github.com/kevincennis/TinyMusic)** — A simple, lightweight music synth/sequencer in JavaScript using the Web Audio API.
 - **[bbc/peaks.js](https://github.com/bbc/peaks.js)** — JavaScript UI component for interacting with audio waveforms
 - **[meyda/meyda](https://github.com/meyda/meyda)** — Audio feature extraction for JavaScript.
-- **[pixijs/pixijs](https://github.com/pixijs/pixijs)** — The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.
+- **[pixijs/pixijs](https://github.com/pixijs/pixijs)** — The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.
 - **[rainyear/javascript-in-one-pic](https://github.com/rainyear/javascript-in-one-pic)** — Learn javascript in one picture.
 - **[bgrins/javascript-astar](https://github.com/bgrins/javascript-astar)** — A* Search / Pathfinding Algorithm in Javascript
 - **[olkinn/forest-blue-iTerm](https://github.com/olkinn/forest-blue-iTerm)** — :evergreen_tree: A fresh calm color theme for iTerm
