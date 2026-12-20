@@ -787,7 +787,7 @@ js/typescript libs and other web frameworks
 - **[tabler/tabler-icons](https://github.com/tabler/tabler-icons)** — A set of over 7000 free MIT-licensed high-quality SVG icons for you to use in your web projects.
 - **[kognise/water.css](https://github.com/kognise/water.css)** — A drop-in collection of CSS styles to make simple websites just a little nicer
 - **[sbstjn/timesheet.js](https://github.com/sbstjn/timesheet.js)** — JavaScript library for HTML5 & CSS3 time sheets
-- **[troxler/awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks)** — List of awesome CSS frameworks in 2026
+- **[troxler/awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks)** — List of awesome CSS frameworks in 2027
 - **[trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms)** — 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings
 - **[Leaflet/Leaflet](https://github.com/Leaflet/Leaflet)** — 🍃 number one JavaScript library for interactive maps 🇺🇦
 - **[lipis/flag-icons](https://github.com/lipis/flag-icons)** — :flags: A curated collection of all country flags in SVG — plus the CSS for easier integration
