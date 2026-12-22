@@ -72,7 +72,7 @@ LLMs, ML, RL, etc.
 - **[lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)** — Focus on prompting and generating
 - **[agno-agi/agno](https://github.com/agno-agi/agno)** — The proactive agent platform
 - **[karpathy/llm.c](https://github.com/karpathy/llm.c)** — LLM training in simple, raw C/CUDA
-- **[khoj-ai/khoj](https://github.com/khoj-ai/khoj)** — Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.
+- **[khoj-ai/khoj](https://github.com/khoj-ai/khoj)** — Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemini, deepseek, kimi)
 - **[open-webui/open-webui](https://github.com/open-webui/open-webui)** — User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
 - **[microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners)** — 21 Lessons, Get Started Building with Generative AI
 - **[f/prompts.chat](https://github.com/f/prompts.chat)** — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
@@ -593,7 +593,7 @@ Books, data, lists, recipes, etc.
 - **[amirrajan/survivingtheappstore](https://github.com/amirrajan/survivingtheappstore)** — My book on getting to the #1 Spot in the App Store. Buy my games to support me.
 - **[kelseyhightower/nocode](https://github.com/kelseyhightower/nocode)** — The best way to write secure and reliable applications. Write nothing; deploy nowhere.
 - **[life4/textdistance](https://github.com/life4/textdistance)** — 📐 Compute distance between sequences. 30+ algorithms, pure python implementation, common interface, optional external libs usage.
-- **[JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)** — Transparent and Efficient Financial Analysis
+- **[JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)** — Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bonds, econometrics and macroeconomics from 30+ sources, every formula written out and documented. Includes a MCP server for Claude, ChatGPT, Gemini, Grok and more.
 - **[ZaneH/piano-trainer](https://github.com/ZaneH/piano-trainer)** — 🎹 Memorize piano scales with ease! A piano practice program w/ MIDI support. Consider it an interactive reference manual
 - **[Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev)** — A collection of free software and free culture resources for making amazing games. (mirror)
 - **[stared/science-based-games-list](https://github.com/stared/science-based-games-list)** — Science-based games - a collaborative list
