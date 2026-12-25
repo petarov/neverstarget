@@ -414,7 +414,7 @@ Golang libs
 - **[golang-ui/nuklear](https://github.com/golang-ui/nuklear)** — This project provides Go bindings for nuklear.h — a small ANSI C GUI library.
 - **[revive-lint/revive](https://github.com/revive-lint/revive)** — 🔥 Fast, strict, configurable, extensible, and beautiful linter for Go
 - **[urfave/cli](https://github.com/urfave/cli)** — A declarative, simple, fast, and fun package for building command line tools in Go
-- **[micro/go-micro](https://github.com/micro/go-micro)** — A framework for apps, agents, and services
+- **[micro/go-micro](https://github.com/micro/go-micro)** — An agent harness and service framework for Go.
 - **[a8m/golang-cheat-sheet](https://github.com/a8m/golang-cheat-sheet)** — An overview of Go syntax and features.
 - **[gonum/gonum](https://github.com/gonum/gonum)** — Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more
 - **[avelino/awesome-go](https://github.com/avelino/awesome-go)** — A curated list of awesome Go frameworks, libraries and software
